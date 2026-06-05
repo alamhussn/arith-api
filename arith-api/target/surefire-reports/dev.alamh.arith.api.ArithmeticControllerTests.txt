@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: dev.alamh.arith.api.ArithmeticControllerTests
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.152 s -- in dev.alamh.arith.api.ArithmeticControllerTests
